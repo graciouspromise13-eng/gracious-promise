@@ -1,0 +1,414 @@
+
+body {
+    background-color: #071B33;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #D4AF37;
+    font-size: 32px;
+}
+
+h2 {
+    color: white;
+}
+
+p {
+    color: #DDDDDD;
+    font-size: 18px;
+}
+
+button {
+    background-color: #D4AF37;
+    color: #071B33;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+header {
+    padding: 20px;
+    border-bottom: 1px solid #D4AF37;
+}
+
+nav {
+.whatsapp-btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #071a35;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.whatsapp-btn:hover {
+    background: white;
+}
+
+    margin: 20px 0;
+}
+
+nav a {
+    color: #D4AF37;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+
+section {
+    padding: 35px 10px;
+    margin: 20px 0;
+}
+
+section h2 {
+    color: #D4AF37;
+}
+
+input, textarea {
+    width: 85%;
+    padding: 12px;
+    border: 1px solid #D4AF37;
+    border-radius: 5px;
+    background: white;
+    font-size: 16px;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.hero {
+    padding: 70px 15px;
+    text-align: center;
+}
+
+.welcome {
+    color: #D4AF37;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    color: #D4AF37;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 21px;
+}
+
+.hero p {
+    line-height: 1.8;
+}
+
+.hero-button,
+.contact-button {
+    display: inline-block;
+    padding: 13px 20px;
+    margin: 10px 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-button {
+    background: #D4AF37;
+    color: #071B33;
+}
+
+.contact-button {
+    border: 2px solid #D4AF37;
+    color: #D4AF37;
+}
+
+#services {
+    padding: 40px 15px;
+}
+
+.service-box {
+    background-color: #102B49;
+    border: 1px solid #D4AF37;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.service-box h3 {
+    color: #D4AF37;
+    font-size: 22px;
+}
+
+.service-box p {
+    color: white;
+    line-height: 1.6;
+}
+
+#portfolio {
+    padding: 40px 15px;
+}
+
+.logo-card {
+    background: #102B49;
+    border: 1px solid #D4AF37;
+    border-radius: 10px;
+    padding: 30px 15px;
+    margin: 20px 0;
+}
+
+.logo-card h3 {
+    color: #D4AF37;
+}
+
+.logo-card p {
+    color: white;
+}
+
+.portfolio-box {
+    margin-top: 25px;
+}
+
+#contact {
+    background: #071a35;
+    color: white;
+}
+
+#contact h2 {
+    color: #d4af37;
+}
+
+#contactForm {
+    max-width: 450px;
+    margin: 25px auto;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #d4af37;
+    border-radius: 5px;
+}
+
+#contactForm textarea {
+    min-height: 120px;
+}
+
+#contactForm button {
+    width: 100%;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    #home {
+        padding: 65px 15px;
+    }
+
+    #home h2 {
+        font-size: 25px;
+    }
+
+    section {
+        padding: 35px 15px;
+    }
+
+    .portfolio-card {
+        width: 100%;
+    }
+
+    #contactForm {
+        width: 100%;
+    }
+}
+
+footer h2 {
+    color: #d4af37;
+    margin-bottom: 12px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+.footer-links a:hover {
+    color: #d4af37;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+#main-header {
+    background: #071a35;
+    padding: 45px 15px;
+    text-align: center;
+
+.navbar {
+    background: #102b50;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navbar a:hover {
+    color: #d4af37;
+}
+}
+
+.brand h1 {
+    color: #d4af37;
+    font-size: 32px;
+    letter-spacing: 4px;
+}
+
+.brand p {
+    color: white;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 15px;
+}
+
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.service-card {
+    background: white;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    padding: 30px 20px;
+    width: 260px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    color: #071a35;
+    margin-bottom: 15px;
+}
+
+.pricing-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.pricing-card {
+    background: white;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    padding: 30px 20px;
+    width: 260px;
+    text-align: center;
+}
+
+.pricing-card h3 {
+    color: #071a35;
+    margin-bottom: 15px;
+}
+
+.pricing-card h2 {
+    color: #d4af37;
+}
+
+.pricing-card p {
+    margin: 15px 0;
+}
+/* FINAL DESIGN CORRECTIONS */
+
+.service-card,
+.portfolio-card,
+.pricing-card {
+    background: #102b50;
+    color: white;
+    border: 2px solid #d4af37;
+}
+
+.service-card h3,
+.portfolio-card h3,
+.pricing-card h3 {
+    color: #d4af37;
+}
+
+.service-card p,
+.portfolio-card p,
+.pricing-card p {
+    color: white;
+}
+
+footer {
+    background: #071a35 !important;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h2 {
+    color: #d4af37;
+}
+.whatsapp-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: #25D366;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+}
